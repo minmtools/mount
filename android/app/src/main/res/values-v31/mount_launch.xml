@@ -1,0 +1,6 @@
+<resources>
+    <style name="MountLaunch" parent="MountTheme">
+        <item name="android:windowSplashScreenBackground">@color/mount_canvas</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/blank_launch_icon</item>
+    </style>
+</resources>

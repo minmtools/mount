@@ -1,0 +1,28 @@
+# Local settings and credentials
+local.properties
+keystore.properties
+signing.properties
+.env
+.env.*
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.mobileprovision
+AuthKey_*.p8
+google-services.json
+GoogleService-Info.plist
+
+# Build output and editor state
+.gradle/
+.kotlin/
+.idea/
+build/
+*.apk
+*.aab
+*.idsig
+.DS_Store
+DerivedData/
+xcuserdata/
+

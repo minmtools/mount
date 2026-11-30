@@ -1,0 +1,14 @@
+<resources>
+    <style name="MountTheme" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="android:windowBackground">@color/mount_canvas</item>
+        <item name="colorSurface">@color/mount_surface</item>
+        <item name="colorPrimary">@color/mount_accent</item>
+        <item name="colorSecondary">@color/mount_accent</item>
+        <item name="colorOnPrimary">@color/mount_on_accent</item>
+        <item name="colorOnSurface">@color/mount_ink</item>
+        <item name="android:colorAccent">@color/mount_accent</item>
+    </style>
+    <style name="MountLaunch" parent="MountTheme">
+        <item name="android:windowDisablePreview">true</item>
+    </style>
+</resources>

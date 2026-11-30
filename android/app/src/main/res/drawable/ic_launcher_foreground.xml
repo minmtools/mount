@@ -1,0 +1,4 @@
+<inset xmlns:android="http://schemas.android.com/apk/res/android"
+    android:drawable="@drawable/mount_logo"
+    android:insetLeft="32.77%" android:insetRight="32.77%"
+    android:insetTop="31.62%" android:insetBottom="31.62%" />

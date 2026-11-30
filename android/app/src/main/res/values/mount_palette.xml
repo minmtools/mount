@@ -1,0 +1,10 @@
+<resources>
+    <color name="mount_canvas">#FFFFFF</color>
+    <color name="mount_surface">#FFFFFF</color>
+    <color name="mount_ink">#000000</color>
+    <color name="mount_muted">#555555</color>
+    <color name="mount_accent">#000000</color>
+    <color name="mount_on_accent">#FFFFFF</color>
+    <color name="mount_tint">#EFEFEF</color>
+    <color name="mount_line">#CACACA</color>
+</resources>
